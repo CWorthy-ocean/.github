@@ -41,10 +41,21 @@ to hear from you, and want you to hear from us.
      `Generated-by`, or similar). Some tools add one by default; remove it
      before you push.
 
-4. **We may close what doesn't follow this policy.** Maintainers may hide
-   comments, and close issues or pull requests, that don't follow it.
-   That includes contributions that look like AI output nobody answers for:
-   generic, off-target, or unable to answer follow-up questions.
+4. **Maintainers decide what to accept.**
+   - We're glad when people use our software and want to improve it. If
+     that's you, open an issue first to tell us what you're working on and
+     what you need. We'd rather work out a change with you than receive one
+     out of the blue, and it's the best way to get a change merged.
+   - Opening an issue or pull request doesn't commit the maintainers to
+     review it, reply to it, or merge it. Contributing doesn't create any
+     obligation on our part, affiliate you with [C]Worthy, or mean we endorse
+     your work.
+   - We may merge a pull request as it is, change it before merging, use part
+     of it, or close it, with or without discussion.
+   - We may hide comments, and close issues or pull requests, that don't
+     follow this policy. That includes contributions that look like AI output
+     nobody answers for: generic, off-target, or unable to answer follow-up
+     questions.
 
 ---
 
